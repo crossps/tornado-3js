@@ -1,4 +1,4 @@
-// THE REAPING shared helpers: asset loading, render targets, full-screen passes, raw materials, GLSL chunks
+// shared helpers: asset loading, render targets, full-screen passes, raw materials, GLSL chunks
 import * as THREE from 'three';
 
 export async function loadBin(name) {

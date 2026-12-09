@@ -1,4 +1,4 @@
-"""THE REAPING: the only clock. Tornado path, camera, wind at the camera and every event, written to
+"""The only clock. Tornado path, camera, wind at the camera and every event, written to
 web/beats.json for the picture.   python tools/timeline.py"""
 import json, math, os
 import numpy as np

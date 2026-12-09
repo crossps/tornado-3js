@@ -1,4 +1,4 @@
-// THE REAPING: one pure function from frame number to picture. beats.json holds the only clock.
+// Tornado: one pure function from frame number to picture. beats.json holds the only clock.
 import * as THREE from 'three';
 import { rt, Pass, loadRaw, clamp, smooth } from './lib.js';
 import { makeClock } from './clock.js';

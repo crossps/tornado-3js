@@ -1,4 +1,4 @@
-"""Render THE REAPING in headless Edge, one browser per worker, each chunk piped raw into its own ffmpeg.
+"""Render the film in headless Chrome or Edge, one browser per worker, each chunk piped raw into its own ffmpeg.
     python render.py OUTDIR [--w 1920] [--spp 4] [--step 1] [--workers 2] [--chunk 120] [--start 0] [--end 2520] [--only 3,4] [--crf 12]
 A chunk that already exists complete is skipped, so a stopped render resumes where it was."""
 import sys, os, argparse, subprocess, time, json, traceback

@@ -1,4 +1,4 @@
-# The Reaping
+# Tornado (three.js)
 
 The complete source for a 42-second, 1080p60 first-person shot of a tornado crossing a farm, rendered in real time with three.js (WebGL2).
 

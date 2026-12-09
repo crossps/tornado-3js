@@ -1,4 +1,4 @@
-"""THE REAPING: tiny static server for the film page (web/ plus /assets/), with an optional sink for POSTed frames.
+"""Tiny static server for the film page (web/ plus /assets/), with an optional sink for POSTed frames.
 Run it directly to watch in a real browser:  python serve.py   (prints the address; ?play=1 plays, ?t=18.2 holds a time)"""
 import http.server, os, threading, functools, sys
 
