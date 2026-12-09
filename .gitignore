@@ -1,0 +1,9 @@
+__pycache__/
+work/
+renders/
+web/beats.json
+assets/anim.bin
+assets/n2.bin
+assets/n3.bin
+assets/parts.json
+assets/impacts.json
